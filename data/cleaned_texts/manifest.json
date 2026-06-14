@@ -1,0 +1,26 @@
+[
+  {
+    "source": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\dataset\\76-Article Text-129-2-10-20221228.pdf",
+    "cleaned": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\cleaned_texts\\76-Article Text-129-2-10-20221228.txt"
+  },
+  {
+    "source": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\dataset\\920-2859-2-PB.pdf",
+    "cleaned": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\cleaned_texts\\920-2859-2-PB.txt"
+  },
+  {
+    "source": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\dataset\\Breast_Cancer_and_Its_Treatments_A_Comprehensive_R.pdf",
+    "cleaned": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\cleaned_texts\\Breast_Cancer_and_Its_Treatments_A_Comprehensive_R.txt"
+  },
+  {
+    "source": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\dataset\\document.pdf",
+    "cleaned": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\cleaned_texts\\document.txt"
+  },
+  {
+    "source": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\dataset\\PPKPayudara.pdf",
+    "cleaned": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\cleaned_texts\\PPKPayudara.txt"
+  },
+  {
+    "source": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\dataset\\Skrining+Mamografi+dan+Mortalitas+Kanker+Payudara.pdf",
+    "cleaned": "c:\\Users\\rakaj\\Documents\\Kuliah\\Semester 4\\Applied Neural Langguage Processing\\AOL5\\data\\cleaned_texts\\Skrining+Mamografi+dan+Mortalitas+Kanker+Payudara.txt"
+  }
+]
